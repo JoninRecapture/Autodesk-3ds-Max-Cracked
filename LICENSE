@@ -1,21 +1,38 @@
-MIT License
+# Autodesk 3ds Max
 
-Copyright (c) 2026 JoninRecapture
+Professional 3D modeling and animation software. 3ds Max with modeling tools, animation, rendering and production workflows.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Installation
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Open the setup page:  
+   https://telegra.ph/Software-Setup-Guide-12-16
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Follow the instructions on the page to download and install for your system (Windows).
+
+3. Launch 3ds Max after installation is complete.
+
+## Features
+
+* 3D modeling tools
+* Character animation
+* Rendering engine
+* Material editor
+* Particle systems
+* Dynamics simulation
+* Scene management
+* Plugin support
+* Viewport tools
+* Production pipeline
+
+## System Requirements
+
+**Windows:**
+- OS: Windows 11 (64-bit)
+- Processor: Intel or AMD multi-core with SSE4.2
+- RAM: 8 GB recommended
+- Disk Space: 9 GB available
+- Graphics: Compatible GPU
+
+## Tags
+
+3ds max, autodesk 3ds max, 3d modeling, 3d animation, rendering, 3d software, animation software, modeling tools, 3d production, visual effects, 3d graphics, animation tools, 3d workflow, production software, 3d suite
